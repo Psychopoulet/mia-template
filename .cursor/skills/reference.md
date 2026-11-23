@@ -43,6 +43,10 @@ Not a separate agent. Map results to **Status**:
 
 Applies to: `mia-back` (`lint-back` / `build-back`) · `mia-front-sdk` / `mia-front-ui` (`lint-front` / `build-front`) · `mia-tests` (`lint-tests` vs `unit-tests`).
 
+## Code
+
+When writing or changing code, prefer clean-code principles: **KISS**, **DRY**, **YAGNI**, and the same family (small units, clear names, no unused abstraction). **General guide, not a gate** — do not set **`fail`** or **`warning`** only because a principle could be applied more strictly. Explicit rules in a skill still apply.
+
 OpenAPI conventions live in [openapi.md](openapi.md) — read from `mia-openapi` / `mia-back` / `mia-review` only.
 
 ## Plugin PLAN.md
