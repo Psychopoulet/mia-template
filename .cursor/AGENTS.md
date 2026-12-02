@@ -5,7 +5,7 @@ How to run the AI workflow that **creates** and **maintains** home-automation pl
 | Doc | Role |
 |-----|------|
 | [skills/mia-orchestrator/SKILL.md](./skills/mia-orchestrator/SKILL.md) | **Runtime pipeline** (create / maintain) |
-| [skills/reference.md](./skills/reference.md) | Shared conventions (cwd, gate, PLAN, lint, conclusions) |
+| [skills/reference.md](./skills/reference.md) | Shared conventions (cwd, gate, PLAN, lint, clean code, conclusions) |
 | [skills/openapi.md](./skills/openapi.md) | OpenAPI conventions — `mia-openapi` / `mia-back` / `mia-review` only |
 
 Skill bodies and conclusions are in **English**.

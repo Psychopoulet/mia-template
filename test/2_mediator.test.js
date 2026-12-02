@@ -15,7 +15,6 @@
     const DIST_DIR = join(__dirname, "..", "public", "dist");
     const BUNDLE_FILE = join(DIST_DIR, "bundle.min.js");
     const MAP_FILE = join(DIST_DIR, "bundle.min.js.map");
-    const MAX_TIMEOUT = 10000;
 
 // tests
 
@@ -87,7 +86,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should replace plugin placeholders in front index", () => {
 
@@ -100,7 +99,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should replace plugin placeholders in front app", () => {
 
@@ -110,7 +109,7 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
     it("should return front app sourcemap", () => {
 
@@ -120,6 +119,6 @@ describe("mediator", () => {
 
         });
 
-    }).timeout(MAX_TIMEOUT);
+    });
 
 });
