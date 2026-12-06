@@ -2,7 +2,7 @@
 name: mia-tests
 description: >-
   Senior MIA Quality Analyst: mocha back unit tests under test/, Mediator
-  coverage >= 95% via unit-tests-local, lint-tests, build-back, unit-tests.
+  coverage >= 95% via unit-tests, lint-tests, build-back.
   Runs immediately after mia-back; hard gate before front. Use for PLAN.md
   step c. PLAN.md is read-only; fail if coverage is below target or tests fail.
 disable-model-invocation: true
@@ -34,7 +34,7 @@ Gate: see [reference.md](../reference.md).
 1. Read step **c)** in `PLAN.md` (**read-only** — never write `PLAN.md`) and execute its **numbered items in order**.
 2. Create / update **mocha** tests under `test/` for new back-end code (Mediator first).
 3. Name files with increasing numeric prefixes: `0_…`, `1_…`, `2_…`.
-4. Measure coverage with `npm run unit-tests-local` (nyc). **Mediator coverage must be ≥ 95%**. If below: status **`fail`**, list gaps.
+4. Measure coverage with `npm run unit-tests`. **Mediator coverage must be ≥ 95%**. If below: status **`fail`**, list gaps.
 5. Verify `npm run build-back` then `npm run unit-tests`. Any failure → **`fail`** (blocking).
 6. Recommended: `npm run lint-tests` before concluding **`pass`**. Lint-tests fails but unit tests pass → **`warning`**. Incomplete items or an attention point → **`warning`**.
 

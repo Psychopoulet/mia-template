@@ -30,7 +30,6 @@ Always use `npm run`:
 | `npm run build-back` | Build back-end |
 | `npm run build-front` | Build front-end |
 | `npm run unit-tests` | Mocha unit tests |
-| `npm run unit-tests-local` | Mocha + nyc coverage |
 | `npm run tests` | Full suite (lint, checks, build, unit tests) |
 
 ## Lint vs build

@@ -34,7 +34,7 @@ II) description de la structure des agents
 
 III) conventions communes (à documenter aussi dans reference.md)
 
-- Scripts npm : toujours préfixer par `npm run` (`npm run build-back`, `npm run build-front`, `npm run unit-tests`, `npm run unit-tests-local`, `npm run tests`, `npm run lint-back`, `npm run lint-front`, etc.)
+- Scripts npm : toujours préfixer par `npm run` (`npm run build-back`, `npm run build-front`, `npm run unit-tests`, `npm run tests`, `npm run lint-back`, `npm run lint-front`, etc.)
 - OpenAPI methods : `put` = création, `post` = mise à jour, `delete` = suppression, `get` = lecture
 - OpenAPI status : succès — `201` pour les `put` ; sinon `200` avec corps ; sinon `204` succès sans corps ; pour les **nouvelles** opérations, erreurs **uniquement via `default`** (ne pas ajouter `401` / `403` / `404` / `409` / etc.) ; **conserver** les réponses d'erreur spécifiques déjà fournies par le template (ex. `404` sur `getPluginStatus`)
 
@@ -171,7 +171,7 @@ IV) sous-agents
     - **gate bloquante** : en `fail` / `blocked`, l'orchestrateur n'enchaîne pas (pas de SDK / UI) tant que les tests ne passent pas
     - il doit utiliser mocha
     - il doit créer les tests unitaires dans le dossier "test" correspondant au nouveau code back en s'assurant un code coverage de 95% au minimum pour le Mediator
-    - mesure du coverage : "npm run unit-tests-local" (nyc). Si coverage Mediator < 95% : statut `fail`, lister les trous
+    - mesure du coverage : "npm run unit-tests". Si coverage Mediator < 95% : statut `fail`, lister les trous
     - il doit s'assurer de la qualité du code livré, de sa découpe (fichiers dans "test", préfixe numérique croissant : 0_, 1_, 2_, …)
     - il doit s'assurer que le code se teste bien avec "npm run build-back" puis "npm run unit-tests" (échec → `fail`, bloquant)
     - lint tests recommandé : "npm run lint-tests" avant de conclure `pass` ; lint-tests KO + tests OK → `warning`
