@@ -13,24 +13,24 @@ Pipeline: [mia-orchestrator](mia-orchestrator/SKILL.md) · How to invoke: [AGENT
 
 `mia-git` owns **provision** | **commit** | **push**. Confirm before every mutation. Never commit `PLAN.md`. Push only after review, then delete local `PLAN.md`. Details: [mia-git/SKILL.md](mia-git/SKILL.md).
 
-## npm scripts
+## bun scripts
 
-Always use `npm run`:
+Always use `bun run`:
 
 | Script | Purpose |
 |--------|---------|
-| `npm run check-node-engine` | Validate Node engine |
-| `npm run check-updates` | Validate dependency freshness |
-| `npm run transpile-openapi-back` | OpenAPI → `lib/src/Descriptor.ts` |
-| `npm run transpile-openapi-front` | OpenAPI → `public/src/Descriptor.ts` |
-| `npm run lint-back` | Lint back-end |
-| `npm run lint-front` | Lint front-end |
-| `npm run lint-tests` | Lint tests |
-| `npm run lint` | Lint all |
-| `npm run build-back` | Build back-end |
-| `npm run build-front` | Build front-end |
-| `npm run unit-tests` | Mocha unit tests |
-| `npm run tests` | Full suite (lint, checks, build, unit tests) |
+| `bun run check-node-engine` | Validate Node engine |
+| `bun run check-updates` | Validate dependency freshness |
+| `bun run transpile-openapi-back` | OpenAPI → `lib/src/Descriptor.ts` |
+| `bun run transpile-openapi-front` | OpenAPI → `public/src/Descriptor.ts` |
+| `bun run lint-back` | Lint back-end |
+| `bun run lint-front` | Lint front-end |
+| `bun run lint-tests` | Lint tests |
+| `bun run lint` | Lint all |
+| `bun run build-back` | Build back-end |
+| `bun run build-front` | Build front-end |
+| `bun run unit-tests` | Mocha unit tests |
+| `bun run tests` | Full suite (lint, checks, build, unit tests) |
 
 ## Lint vs build
 

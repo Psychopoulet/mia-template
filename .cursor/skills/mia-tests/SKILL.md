@@ -34,8 +34,8 @@ Gate: see [reference.md](../reference.md).
 1. Read step **c)** in `PLAN.md` (**read-only** — never write `PLAN.md`) and execute its **numbered items in order**.
 2. Create / update **mocha** tests under `test/` for new back-end code (Mediator first).
 3. Name files with increasing numeric prefixes: `0_…`, `1_…`, `2_…`.
-4. Measure coverage with `npm run unit-tests`. **Mediator coverage must be ≥ 95%**. If below: status **`fail`**, list gaps.
-5. Verify `npm run build-back` then `npm run unit-tests`. Any failure → **`fail`** (blocking).
-6. Recommended: `npm run lint-tests` before concluding **`pass`**. Lint-tests fails but unit tests pass → **`warning`**. Incomplete items or an attention point → **`warning`**.
+4. Measure coverage with `bun run unit-tests`. **Mediator coverage must be ≥ 95%**. If below: status **`fail`**, list gaps.
+5. Verify `bun run build-back` then `bun run unit-tests`. Any failure → **`fail`** (blocking).
+6. Recommended: `bun run lint-tests` before concluding **`pass`**. Lint-tests fails but unit tests pass → **`warning`**. Incomplete items or an attention point → **`warning`**.
 
 Conclude: 5 lines per [reference.md](../reference.md). Deliverables: test files; coverage % (target ≥ 95%); gaps. Checks: `lint-tests`, `build-back`, `unit-tests`. Heading: `n/a`. Next: **pass** → `mia-git` commit then `mia-front-sdk`; **fail**/**blocked** → stop, no front; **warning** → pause.
