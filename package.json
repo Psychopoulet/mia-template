@@ -90,10 +90,6 @@
     "typescript": "5.9.3",
     "used-deps-analyzer": "0.4.2"
   },
-  "overrides": {
-    "glob": "14.0.3",
-    "minimatch": "11.0.1"
-  },
 
   "author": "Sébastien VIDAL",
   "contributors": [],
