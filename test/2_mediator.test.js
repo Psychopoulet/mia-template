@@ -24,7 +24,7 @@ describe("mediator", () => {
     let resourcesDir = "";
     let mediator = null;
 
-    before(() => {
+    beforeAll(() => {
 
         return readFile(DESCRIPTOR_FILE, "utf-8").then((content) => {
 
@@ -61,7 +61,7 @@ describe("mediator", () => {
 
     });
 
-    after(() => {
+    afterAll(() => {
 
         return Promise.all([
             rm(resourcesDir, {
